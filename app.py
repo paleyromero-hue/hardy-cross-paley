@@ -19,8 +19,9 @@ def check_password():
     logo_file = "logo.png" # Cargar el logotipo que guardaste
     st.image(logo_file, width=200, output_format="PNG") # width ajustado
 
-    st.title("🏗️ Bienvenida a Hardy Cross | Paley")
+    st.title("🏗️ SOFWARE METODO DE CROOS")
     st.markdown("**Desarrollado por Paley Engineering**")
+    st.markdown("**Version: 1.1**")
 
     # Formulario de contraseña
     st.markdown("---")
